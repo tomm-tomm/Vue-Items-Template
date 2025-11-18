@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": {
+            "en": "Item #1",
+            "sk": "Položka #1"
+        },
+        "category": {
+            "id": 1
+        },
+        "description": {
+            "en": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed eros nisl, scelerisque quis rhoncus eu, pharetra vel nibh. Maecenas elementum tellus at tristique blandit.",
+            "sk": "Curabitur sit amet lorem velit. Suspendisse quis lacus consectetur, condimentum nisl non, accumsan nisi. Nulla ac luctus ligula. Nulla facilisi."
+        }
+    },
+    {
+        "id": 2,
+        "name": {
+            "en": "Item #2",
+            "sk": "Položka #2"
+        },
+        "category": {
+            "id": 1
+        },
+        "description": {
+            "en": "Aenean vulputate dictum tellus sed consequat. Aliquam lorem felis, faucibus vitae imperdiet id, ultrices vel ex. Quisque sit amet aliquet tellus.",
+            "sk": "Pellentesque gravida purus quis augue tristique rhoncus. Cras ut lacinia arcu. Nam rutrum nisi at consectetur tincidunt. In hac habitasse platea dictumst."
+        }
+    },
+    {
+        "id": 3,
+        "name": {
+            "en": "Item #3",
+            "sk": "Položka #3"
+        },
+        "category": {
+            "id": 2
+        },
+        "description": {
+            "en": "In vel convallis ante. Cras sed nisi molestie leo hendrerit facilisis ac ut nisi. Fusce lectus magna, ultricies et hendrerit vel, tincidunt non felis.",
+            "sk": "Vestibulum lacinia consectetur ipsum eget dictum. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sodales lacus et sem laoreet, tincidunt consectetur sem suscipit."
+        }
+    },
+    {
+        "id": 4,
+        "name": {
+            "en": "Item #4",
+            "sk": "Položka #4"
+        },
+        "category": {
+            "id": 2
+        },
+        "description": {
+            "en": "Nulla vel mauris ultricies, ultricies est vel, condimentum nunc. Cras tellus augue, euismod eget vulputate et, ullamcorper eu justo. Nam et urna libero.",
+            "sk": "Quisque tincidunt enim sed felis consectetur lobortis. Morbi congue nisl quis elit pulvinar posuere. Phasellus augue ex, consequat non vestibulum eu, pharetra eget arcu."
+        }
+    },
+    {
+        "id": 5,
+        "name": {
+            "en": "Item #5",
+            "sk": "Položka #5"
+        },
+        "category": {
+            "id": 3
+        },
+        "description": {
+            "en": "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Integer suscipit ligula eu nulla sagittis pellentesque.",
+            "sk": "Nulla erat lacus, ornare eu ullamcorper quis, lobortis vitae lectus. Nam volutpat mauris tellus, non ultrices neque commodo sit amet."
+        }
+    }
+]

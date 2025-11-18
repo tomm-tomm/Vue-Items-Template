@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": {
+            "en": "Category #1",
+            "sk": "Kategória #1"
+        }
+    },
+    {
+        "id": 2,
+        "name": {
+            "en": "Category #2",
+            "sk": "Kategória #2"
+        }
+    },
+    {
+        "id": 3,
+        "name": {
+            "en": "Category #3",
+            "sk": "Kategória #3"
+        }
+    }
+]

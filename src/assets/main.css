@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* Dark theme activation. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+}
+
+@layer utilities {
+  button,
+  input[type="checkbox"] {
+    @apply cursor-pointer;
+  }
+
+  .shadow-top-sm {
+    box-shadow: 0 -1px 2px 0 rgb(0 0 0 / 0.05);
+  }
+
+  .shadow-bottom-sm {
+    box-shadow: -1px 2px 0 0 rgb(0 0 0 / 0.05);
+  }
+
+  /* Search Modal */
+  .modal-container {
+      display: grid;
+      place-items: center;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.9);
+      color: #fff;
+  }
+
+  .modal-enter-active,
+  .modal-leave-active {
+      transition: opacity 1s;
+  }
+
+  .modal-enter-from,
+  .modal-leave-to {
+      opacity: 0;
+  }
+
+  .modal-enter-to,
+  .modal-leave-from {
+      opacity: 100;
+  }
+}

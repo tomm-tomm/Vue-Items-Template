@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "text": "Nam dictum nunc lectus, ac semper lorem ultricies non. Sed maximus ex bibendum gravida porta. Quisque feugiat dui sed interdum porttitor.",
+        "name": "Alex",
+        "language": "en",
+        "item_id": 1
+    },
+    {
+        "id": 2,
+        "text": "Cras sagittis turpis id aliquet ultrices. Pellentesque gravida volutpat felis eget pretium. Vivamus pellentesque cursus quam. Ut vel consectetur purus.",
+        "name": "Sam",
+        "language": "en",
+        "item_id": 1
+    },
+    {
+        "id": 3,
+        "text": "Proin imperdiet tincidunt venenatis. Donec ac nulla eget urna posuere vehicula. Morbi et quam tellus. In id laoreet dolor. Vivamus elit risus, tincidunt at turpis nec, ultrices rutrum odio.",
+        "name": "Niko",
+        "language": "en",
+        "item_id": 2
+    },
+    {
+        "id": 4,
+        "text": "Curabitur faucibus ex eget eleifend volutpat. Donec elementum sed metus eget suscipit. Nam nibh dui, elementum ac molestie eget, aliquet eu urna. In venenatis sodales ornare.",
+        "name": "Robin",
+        "language": "sk",
+        "item_id": 1
+    },
+    {
+        "id": 5,
+        "text": "Suspendisse porta diam a neque dictum condimentum. In blandit augue purus, in dapibus sapien facilisis vel. Ut a nisi hendrerit, facilisis nunc ac, tincidunt nibh.",
+        "name": "Sasha",
+        "language": "sk",
+        "item_id": 1
+    },
+    {
+        "id": 6,
+        "text": "Phasellus pulvinar vulputate erat in dictum. Morbi quis odio a lectus placerat fringilla. Nulla facilisi. Donec a varius dui, ac dictum diam. Praesent eget augue nec felis bibendum tempus.",
+        "name": "Alex",
+        "language": "sk",
+        "item_id": 2
+    }
+]
