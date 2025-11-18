@@ -16,8 +16,8 @@ coverage
 
 # Editor directories and files
 .vscode/*
-!.vscode/extensions.json
 .idea
+.editorconfig
 *.suo
 *.ntvs*
 *.njsproj
