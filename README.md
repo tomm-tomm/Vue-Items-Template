@@ -1,4 +1,4 @@
-A small Vue 3 application (Composition API, <script setup>) that:
+A small Vue 3 application (Composition API, &lt;script setup&gt;) that:
 
 - loads items and categories from JSON,
 - lets users filter items by category and search (with a minimum search length),
