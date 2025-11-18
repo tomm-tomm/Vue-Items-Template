@@ -15,7 +15,7 @@ The app uses the following state sources:
 - global reactive singletons – for searchText and selectedCategories,
 - sessionStorage – for comments (with an option to switch to a JSON file as the source).
 
-The app combines the features of these snippets (find them in my projects list):
+The app combines the features of these snippets (find them in my stackblitz.com projects list - https://stackblitz.com/@tomi-h):
 
 - See More Items,
 - Show Items By Category,
